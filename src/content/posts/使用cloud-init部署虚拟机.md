@@ -3,7 +3,7 @@ title: Parallels Desktop 虚拟机镜像转换与 Cloud-init NoCloud 初始化�
 published: 2026-11-11
 pinned: true
 description: 基于 Parallels Desktop 与 Fedora 44，介绍如何制作 Golden Image、转换 QCOW2 虚拟磁盘，并通过 cloud-init NoCloud 数据源与 Seed ISO，实现虚拟机用户、SSH 密钥、主机名及网络配置的自动化初始化。
-tags: [cloud-init,kvm,parallels desktop]
+tags: [cloud-init,MacOS,kvm]
 category: 虚拟化
 draft: false
 ---
