@@ -33,7 +33,7 @@ flowchart TB
 | `kubuntu` | `metal` | `node-role/kubernetes.io=metal`、`gpu=true` |
 
 # 安装 NVIDIA Container Toolkit
-
+参考：[Installing the NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#installing-the-nvidia-container-toolkit)
 ## 1. 安装所需的前置依赖
 ```bash
 sudo apt-get update && sudo apt-get install -y --no-install-recommends \
@@ -113,8 +113,9 @@ version = 3
 NVIDIA device plugin for Kubernetes以DaemonSet的形式运行在集群中，此应用有以下能力：
 - 展示集群中各节点上的 GPU 数量
 - 监控 GPU 的健康状况
-- 在 Kubernetes 集群中运行支持 GPU 的容器
+- 在 Kubernetes 集群中运行支持 GPU 的容器  
 
+参考：[NVIDIA device plugin for Kubernetes](https://github.com/NVIDIA/k8s-device-plugin)
 ## 1. 检查驱动和前置要求
 1. 检查NVIDIA驱动版本
 ```bash
