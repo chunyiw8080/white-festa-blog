@@ -1,5 +1,5 @@
 ---
-title: "为 Kubernetes 集群配置 NVIDIA GPU 支持"
+title: "[AI-homelab] 为 Kubernetes 集群配置 NVIDIA GPU 支持"
 published: 2026-12-23
 pinned: true
 description: "将 KVM 宿主机作为 GPU 节点加入 Kubernetes 集群，使用 NVIDIA Container Toolkit 为 containerd 配置 NVIDIA 运行时，通过 NVIDIA Device Plugin 注册 GPU 资源，并结合 RuntimeClass 在 Pod 中按需使用宿主机的 GPU。"
